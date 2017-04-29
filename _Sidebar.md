@@ -2,7 +2,7 @@
 Spigot Page  
 
 Plugin Usage
-* Configuration
+* [Configuration](https://github.com/DeadmanDungeons/AudioConnect/wiki/config.yml)
 * Commands
 * Permissions
 * WorldGuard Integration
