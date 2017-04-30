@@ -4,7 +4,7 @@ Spigot Page
 **Plugin Usage**
 * [Configuration](https://github.com/DeadmanDungeons/AudioConnect/wiki/config.yml)
 * [Commands](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands)
-* Permissions
+* [Permissions](https://github.com/DeadmanDungeons/AudioConnect/wiki/permissions)
 * WorldGuard Integration
 * Language files
 
