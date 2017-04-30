@@ -3,10 +3,10 @@ Spigot Page
 
 Plugin Usage
 * [Configuration](https://github.com/DeadmanDungeons/AudioConnect/wiki/config.yml)
-* Commands
+* [Commands](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands)
 * Permissions
 * WorldGuard Integration
 * Language files
 
 Webapp Usage
-* 
+* Upload Audio
