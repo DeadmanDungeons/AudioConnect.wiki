@@ -3,7 +3,8 @@ Spigot Page
 
 ---
 
-**Plugin Usage**  
+**Plugin Usage**
+
 [Configuration](https://github.com/DeadmanDungeons/AudioConnect/wiki/config.yml)  
 [Commands](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands)  
 [Permissions](https://github.com/DeadmanDungeons/AudioConnect/wiki/permissions)  
