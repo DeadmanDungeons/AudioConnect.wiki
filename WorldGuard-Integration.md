@@ -84,6 +84,6 @@ The result value is: `music-1,music-3,id=music-4:time=night,id=music-2:time=day`
 **Notes:**
 
 The behavior for combining duplicate entries is undefined.  What determines a "duplicate entry" is specific to the flag type.  
-With `audio` flags, the audio-id and track-id properties together are unique and cannot be duplicated.  
-With `audio-delay` flags, the track-id property is unique and cannot be duplicated.  
+With `audio` flags, the `audio-id` and `track-id` properties together are unique and cannot be duplicated.  
+With `audio-delay` flags, the `track-id` property is unique and cannot be duplicated.  
 So in the previous example, if region-1 instead had `id=music-2:time:night`, it is unknown whether the entry from region-1 or region-2 would be used because they both define 'music-2' on the default track. This means `music-2` may play only at night or only at day.
