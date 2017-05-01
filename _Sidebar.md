@@ -1,5 +1,7 @@
 <a href="https://minecraftaudio.com" target="_blank">MinecraftAudio.com</a>  
-Spigot Page  
+Spigot Page
+
+---
 
 **Plugin Usage**
 * [Configuration](https://github.com/DeadmanDungeons/AudioConnect/wiki/config.yml)
