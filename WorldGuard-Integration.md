@@ -19,11 +19,11 @@ The `audio` flag is used to define audio sources and settings on a region.
 
 **Properties:**
 
-| key     | value                                               | required |
-| ------- | --------------------------------------------------- | -------- |
-| `id`    | The identifier of an audio source to play           | true     |
-| `track` | The identifier of an audio track to play on         | false    |
-| `time`  | When to play `day`, `night`, `morning`, `afternoon` | false    |
+| key     | value                                                | required |
+| ------- | ---------------------------------------------------- | -------- |
+| `id`    | The identifier of an audio source to play            | true     |
+| `track` | The identifier of an audio track to play on          | false    |
+| `time`  | When to play: `day`, `night`, `morning`, `afternoon` | false    |
 
 The `id=` can be omitted if all other properties are undefined so that only the audio-id is specified.
 
