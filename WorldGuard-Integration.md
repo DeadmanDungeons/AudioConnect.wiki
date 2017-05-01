@@ -1,4 +1,4 @@
-The WorldGuard region integration is the most powerful and useful feature in AudioConnect.  Using custom region flags, you can define location based audio and control how it is played with region and track settings.
+The [WorldGuard](https://github.com/sk89q/WorldGuard) region integration is the most powerful and useful feature in AudioConnect.  Using custom region flags, you can define location based audio and control how it is played with region and track settings.
 
 # Region Flags
 
