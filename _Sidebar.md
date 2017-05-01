@@ -5,8 +5,4 @@ Spigot Page
 * [Configuration](https://github.com/DeadmanDungeons/AudioConnect/wiki/config.yml)
 * [Commands](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands)
 * [Permissions](https://github.com/DeadmanDungeons/AudioConnect/wiki/permissions)
-* WorldGuard Integration
-* Language files
-
-**Webapp Usage**
-* Upload Audio
+* [WorldGuard Integration](https://github.com/DeadmanDungeons/AudioConnect/wiki/worldguard-integration)
