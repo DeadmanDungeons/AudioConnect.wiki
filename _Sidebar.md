@@ -1,5 +1,5 @@
 <a href="https://minecraftaudio.com" target="_blank">MinecraftAudio.com</a>  
-Spigot Page
+<a href="https://www.spigotmc.org/resources/audioconnect.40339/" target="_blank">Spigot Page</a>  
 
 ---
 
