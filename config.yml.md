@@ -34,6 +34,10 @@ reconnect:
 Configure various plugin options
 ```yaml
 options:
+  # The locale language code to use for messages.
+  # Supported locales: 'en' (english), 'de' (german), 'fr' (french)
+  locale: 'en'
+
   # The Amount of time in seconds from the last executed command.
   # Prevents a player from executing any AudioConnect command too quickly.
   command-cooldown: 5
