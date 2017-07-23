@@ -36,4 +36,5 @@ Permission nodes for admin commands
 | audioconnect.admin.send   | op      | `/ac send`   |
 | audioconnect.admin.list   | op      | `/ac list`   |
 | audioconnect.admin.verify | op      | `/ac verify` |
+| audioconnect.admin.import | op      | '/ac import' |
 | audioconnect.admin.reload | op      | `/ac reload` |
