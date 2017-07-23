@@ -12,10 +12,12 @@ Use `/ac help` for command details in-game or in-console.
 * [Mute](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#mute)
 * [Unmute](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#unmute)
 * [List Players](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#list-players)
+* [List Regions](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#list-regions)
 * [List Audio](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#list-audio)
 * [Send All](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#send-all)
 * [Send Player](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#send-player)
 * [Verify](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#verify)
+* [Import](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#import)
 * [Reload](https://github.com/DeadmanDungeons/AudioConnect/wiki/commands#reload)
 
 ---
@@ -51,6 +53,13 @@ Unmute the currently muted audio in your audio stream to the previous volume
 **Description:**  
 List all players that are connected to the web client for this server
 
+# List Regions
+
+**Usage:** `/ac list regions [page]`  
+**Executable:** in-game, in-console  
+**Description:**  
+List all the audio regions in each world and their settings
+
 # List Audio
 
 **Usage:** `/ac list audio [page]`  
@@ -78,6 +87,14 @@ Send a connected player an audio source to be played on the given track or the d
 **Executable:** in-game, in-console  
 **Description:**  
 Verify the public address of this server with your account at minecraftaudio.com
+
+# Import
+
+**Usage:** `/ac import mcjukebox`  
+**Executable:** in-game, in-console  
+**Description:**  
+Import the regions and audio files from the current MCJukebox plugin installation.
+Use this for easy conversion from MCJukebox (if installed).
 
 # Reload
 
